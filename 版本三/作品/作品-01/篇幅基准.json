@@ -1,0 +1,44 @@
+{
+  "schema": "length-baseline/v1",
+  "source": "我在精神病院学斩神 作者：三九音域.txt",
+  "chapters_total": 2023,
+  "chapters_used": 2020,
+  "hanzi": {
+    "median": 1759.0,
+    "p10": 1676.0,
+    "p90": 1870.1,
+    "mean": 1770.6
+  },
+  "paras": {
+    "median": 58.0,
+    "p10": 49.0,
+    "p90": 70.0,
+    "mean": 58.7
+  },
+  "para_mean": {
+    "median": 30.6,
+    "p10": 25.3,
+    "p90": 36.1,
+    "mean": 30.7
+  },
+  "quote_paras": {
+    "median": 25.0,
+    "p10": 14.0,
+    "p90": 38.0,
+    "mean": 25.6
+  },
+  "quote_para_ratio": {
+    "median": 0.4,
+    "p10": 0.2,
+    "p90": 0.6,
+    "mean": 0.4
+  },
+  "note": "四量基准由源书逐章实测得出：汉字数与段数决定篇幅，段均决定「段落肥瘦」，引号段占比决定「对白是不是一句一段」。只纳入 900–4000 字的章。",
+  "quota": {
+    "hanzi": 1759,
+    "paras": 58,
+    "para_mean": 30.6,
+    "quote_paras": 25,
+    "quote_para_ratio": 0.4
+  }
+}
