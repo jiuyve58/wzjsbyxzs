@@ -1,0 +1,55 @@
+{
+  "schema": "anchor-receipt/v1",
+  "package": "三九音域创作认知",
+  "book": "作品-01",
+  "scene": [
+    "03-心理内心戏.md",
+    "06-群像博弈.md"
+  ],
+  "anchors": [
+    {
+      "file": "03-心理内心戏.md",
+      "sha256": "5d896aa304c97da86b2cdf48e3060890a6c62d29db8bc94e4d7a314009ac1e51",
+      "cjk": 2117,
+      "chapter": ""
+    },
+    {
+      "file": "06-群像博弈.md",
+      "sha256": "f2bff586d91a02ba855305549365e5693f995cbe550fac2310949c6a6bbc0d66",
+      "cjk": 2124,
+      "chapter": ""
+    }
+  ],
+  "draft": "03-原创示例/反写版-原创场景.md",
+  "draft_name": "反写版-原创场景.md",
+  "loaded_at": "2026-11-07T23:52:30+08:00",
+  "loaded_at_ts": 1794066750,
+  "rule": "写之前加载；写后闸门校验：回执存在 + 锚点哈希未变 + 绑定同一草稿 + 草稿晚于加载",
+  "length_quota": {
+    "hanzi": [
+      1676,
+      1870
+    ],
+    "paras": [
+      49,
+      70
+    ],
+    "para_mean": [
+      25.3,
+      36.1
+    ],
+    "quote_paras": [
+      14,
+      38
+    ],
+    "target": {
+      "hanzi": 1759,
+      "paras": 58,
+      "para_mean": 30.6,
+      "quote_paras": 25,
+      "quote_para_ratio": 0.4
+    },
+    "identity": "汉字数 ≈ 段数 × 段均：写够段数即可，不要拉长句子",
+    "source": "我在精神病院学斩神 作者：三九音域.txt"
+  }
+}
